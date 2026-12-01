@@ -1,0 +1,13 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 160" fill="none">
+  <g stroke="#99704D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M48 57h66v39a28 28 0 0 1-28 28h-10a28 28 0 0 1-28-28V57Z"/>
+    <path d="M114 67h12a15 15 0 0 1 0 30h-13"/>
+    <path d="M65 42c-8-10 8-15 0-26"/>
+    <path d="M84 42c-8-10 8-15 0-26"/>
+    <path d="M103 42c-8-10 8-15 0-26"/>
+    <path d="M39 134h104"/>
+  </g>
+  <text x="165" y="91" fill="#302019" font-family="Georgia,serif" font-size="47" letter-spacing="1">BREW HAVEEN</text>
+  <text x="168" y="119" fill="#99704D" font-family="Arial,sans-serif" font-size="11" letter-spacing="5">MORE THAN COFFEE</text>
+</svg>

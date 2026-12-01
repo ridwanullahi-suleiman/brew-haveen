@@ -1,0 +1,73 @@
+
+@import "tailwindcss";
+
+:root {
+  --background: #f8f5ef;
+  --foreground: #302019;
+  --coffee: #99704d;
+  --coffee-dark: #302019;
+  --coffee-light: #eee8de;
+  --text-muted: #77675d;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-dm-sans), sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  text-decoration: none;
+  -webkit-tap-highlight-color: transparent;
+}
+button {
+  font: inherit;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+::selection {
+  background: var(--coffee);
+  color: white;
+}
+
+/* Consistent section positioning */
+section[id] {
+  scroll-margin-top: 85px;
+}
+
+/* Better keyboard accessibility */
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--coffee);
+  outline-offset: 5px;
+}
+
+/* Reduced motion accessibility */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
