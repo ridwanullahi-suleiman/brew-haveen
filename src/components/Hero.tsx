@@ -8,10 +8,7 @@ import { ArrowDown, ArrowUpRight } from "lucide-react";
 
 export default function Hero() {
   return (
-    <section
-      id="home"
-      className="relative overflow-hidden bg-[#F8F5EF]"
-    >
+    <section id="home" className="relative overflow-hidden bg-[#F8F5EF]">
       <div className="mx-auto grid min-h-[700px] max-w-[1440px] items-center gap-12 px-6 py-16 md:grid-cols-2 md:px-16 md:py-20">
 
         {/* Left Content */}
@@ -71,7 +68,9 @@ export default function Hero() {
               <div
                 key={item.number}
                 className={`${
-                  index !== 0 ? "border-l border-[#99704D]/50 pl-5 sm:pl-8" : ""
+                  index !== 0
+                    ? "border-l border-[#99704D]/50 pl-5 sm:pl-8"
+                    : ""
                 }`}
               >
                 <p className="font-serif text-4xl text-[#302019] sm:text-5xl">
@@ -93,14 +92,15 @@ export default function Hero() {
           className="relative min-h-[440px] sm:min-h-[560px]"
         >
           <div className="absolute inset-0 overflow-hidden rounded-tl-[180px] rounded-br-[180px]">
-            <Image
-              src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085"
-              alt="Freshly prepared coffee in a warm café setting"
-              fill
-              priority
-              sizes="(max-width: 768px) 100vw, 50vw"
-              className="object-cover transition-transform duration-1000 hover:scale-105"
-            />
+<Image
+  src="/images/coffee-story.jpg"
+  alt="Freshly prepared coffee in a warm café setting"
+  fill
+  priority
+  loading="eager"
+  sizes="(max-width: 768px) 100vw, 50vw"
+  className="object-cover transition-transform duration-1000 hover:scale-105"
+/>
 
             <div className="absolute inset-0 bg-gradient-to-t from-[#302019]/35 via-transparent to-transparent" />
           </div>

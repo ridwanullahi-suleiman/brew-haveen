@@ -13,7 +13,6 @@ export default function About() {
       className="overflow-hidden bg-[#EEE8DE] px-6 py-24 md:px-16 md:py-32"
     >
       <div className="mx-auto grid max-w-[1440px] items-center gap-16 lg:grid-cols-2 lg:gap-24">
-
         {/* Image Composition */}
         <motion.div
           initial={{ opacity: 0, x: -35 }}
@@ -23,13 +22,14 @@ export default function About() {
           className="relative"
         >
           <div className="relative h-[430px] overflow-hidden sm:h-[560px]">
-<Image
-  src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=1200&q=85"
-  alt="Freshly prepared coffee in a beautiful café"
-  fill
-  sizes="(max-width: 1024px) 100vw, 50vw"
-  className="object-cover transition-transform duration-700 hover:scale-105"
-/>
+            <Image
+              src="/images/coffee-story.jpg"
+              alt="Freshly prepared coffee in a beautiful café"
+              fill
+              priority={false}
+              sizes="(max-width: 1024px) 100vw, 50vw"
+              className="object-cover transition-transform duration-700 hover:scale-105"
+            />
           </div>
 
           {/* Decorative Label */}
